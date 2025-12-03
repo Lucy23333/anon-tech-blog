@@ -92,35 +92,29 @@ const projectList = [
   { 
     id: 1, 
     name: "Project Hawkeye", 
-    tag: "Go / AI / MySQL", 
+    tag: "Go / Microservices", 
     desc: "A visual recognition system backed by robust Go microservices.",
     detail: "Built a high-concurrency visual recognition backend using Go (Gin framework). Integrated OpenCV for image processing and deployed via Docker on a Linux cluster.",
-    image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&q=80&w=1000" // 模拟后端监控图
+    image: "hawkeye.png" 
   },
   { 
     id: 2, 
-    name: "Cyber RPG", 
+    name: "a1 RPG", 
     tag: "Unity / C#", 
     desc: "An experimental 3D game project exploring rendering pipelines.",
     detail: "Developed a prototype RPG using Unity URP. Implemented custom shader graphs for holographic effects and optimized particle systems for mobile devices.",
-    image: "https://images.unsplash.com/photo-1614726365723-49cfae92782f?auto=format&fit=crop&q=80&w=1000" // 模拟游戏画面
+    image: "rpg-demo.png" 
   },
   { 
     id: 3, 
-    name: "Virtual Lab", 
-    tag: "Docker / Linux", 
-    desc: "Automated deployment environment for university experiments.",
-    detail: "Designed a virtualization solution using VMware and Docker Compose to instantly provision lab environments for students, reducing setup time by 80%.",
-    image: "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&q=80&w=1000" // 模拟服务器/终端
-  },
-  { 
-    id: 4, 
-    name: "Hyper Blog", 
+    name: "Hyper Portfolio", 
     tag: "Vue 3 / WebGL", 
-    desc: "The site you are looking at right now. Pure 3D experience.",
-    detail: "A portfolio site challenging standard web layouts. Uses Vue 3 for logic and Spline for real-time 3D rendering, featuring custom cursor physics.",
-    image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1000" // 模拟网页设计
-  }
+    desc: "The 3D website you are visiting now.",
+    detail: "My personal digital garden. Built with Vue 3 and Spline 3D. Features a terminal-style loading screen, physics-based cursor interaction, and fully responsive glassmorphism UI.",
+    // 这个可以用一张你网站自己的截图，或者暂时先用网图占位
+    image: "anon-tech-blog.png"
+  },
+
 ];
 
 const activeSection = ref('home');
