@@ -95,7 +95,8 @@ const projectList = [
     tag: "Go / Microservices", 
     desc: "A visual recognition system backed by robust Go microservices.",
     detail: "Built a high-concurrency visual recognition backend using Go (Gin framework). Integrated OpenCV for image processing and deployed via Docker on a Linux cluster.",
-    image: "hawkeye.png" 
+    image: "Hawkyey_demo.png" ,
+    githubLink: "https://github.com/Lucy23333/Hawkeye.git"
   },
   { 
     id: 2, 
@@ -111,7 +112,6 @@ const projectList = [
     tag: "Vue 3 / WebGL", 
     desc: "The 3D website you are visiting now.",
     detail: "My personal digital garden. Built with Vue 3 and Spline 3D. Features a terminal-style loading screen, physics-based cursor interaction, and fully responsive glassmorphism UI.",
-    // 这个可以用一张你网站自己的截图，或者暂时先用网图占位
     image: "anon-tech-blog.png"
   },
 
@@ -157,7 +157,7 @@ const sceneUrl = "https://prod.spline.design/7V0-Z2gtuudEftbP/scene.splinecode";
         <div class="terminal-container">
           <div class="terminal-header">
             <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-            <span class="terminal-title">ROOT@LUCY-DEV:~</span>
+            <span class="terminal-title">ROOT@ANON-DEV:~</span>
           </div>
           <div id="terminal-box" class="terminal-content">
             <div v-for="(log, index) in terminalLogs" :key="index" class="log-line">{{ log }}</div>
@@ -179,7 +179,7 @@ const sceneUrl = "https://prod.spline.design/7V0-Z2gtuudEftbP/scene.splinecode";
 
       <div class="text-panel">
         <nav class="nav-bar">
-          <span class="logo nav-btn" @click="switchSection('home')">LUCY.DEV</span>
+          <span class="logo nav-btn" @click="switchSection('home')">ANON.DEV</span>
           <div class="menu-links">
             <span class="nav-btn" :class="{ active: activeSection === 'projects' }" @click="switchSection('projects')">Projects</span>
             <span class="nav-btn" :class="{ active: activeSection === 'about' }" @click="switchSection('about')">About</span>
@@ -240,10 +240,25 @@ const sceneUrl = "https://prod.spline.design/7V0-Z2gtuudEftbP/scene.splinecode";
             <div class="modal-body">
               <p>{{ selectedProject.detail }}</p>
             </div>
-            <div class="modal-actions">
-              <button class="primary-btn">GITHUB</button>
-              <button class="secondary-btn">DEMO</button>
-            </div>
+        <div class="modal-actions">
+  <a 
+    v-if="selectedProject.githubLink" 
+    :href="selectedProject.githubLink" 
+    target="_blank" 
+    class="action-link"
+  >
+    <button class="primary-btn">GITHUB</button>
+  </a>
+
+  <a 
+    v-if="selectedProject.demoLink" 
+    :href="selectedProject.demoLink" 
+    target="_blank" 
+    class="action-link"
+  >
+    <button class="secondary-btn">DEMO</button>
+  </a>
+</div>
           </div>
         </div>
       </Transition>
@@ -300,6 +315,7 @@ const sceneUrl = "https://prod.spline.design/7V0-Z2gtuudEftbP/scene.splinecode";
 .project-tag { color: #00ffcc; }
 .arrow { margin-left: auto; opacity: 0; transition: all 0.3s; transform: translateX(-10px); color: #00ffcc; }
 .project-card:hover .arrow { opacity: 1; transform: translateX(0); }
+.action-link {text-decoration: none; }
 
 /* Loading & Toast */
 .loading-overlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: #000; z-index: 20000; display: flex; flex-direction: column; justify-content: center; align-items: center; }
