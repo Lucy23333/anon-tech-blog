@@ -64,7 +64,7 @@ onUnmounted(() => { if (animationFrameId) cancelAnimationFrame(animationFrameId)
 
 // 复制邮箱功能
 const copyEmail = () => {
-  navigator.clipboard.writeText("1905224593@qq.com"); // 替换成你的真实邮箱
+  navigator.clipboard.writeText("1905224593@qq.com"); 
   showNotification.value = true;
   setTimeout(() => { showNotification.value = false; }, 2000);
 };
