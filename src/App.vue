@@ -73,15 +73,15 @@ const copyEmail = () => {
 const sections = {
   home: {
     title: "SOFTWARE ENGINEER",
-    mainHeading: ["BUILDING", "THE", "FUTURE"],
+    mainHeading: ["Code", "Cluster", "Pixels"],
     description: "Welcome to my digital workspace. Exploration of Go, Virtualization, and 3D Web.",
     buttonText: "VIEW PORTFOLIO",
     target: 'projects'
   },
   about: {
     title: "ABOUT ME",
-    mainHeading: ["STUDENT", "&", "HACKER"],
-    description: "I am a software engineering student based in China. Passionate about game dev (Unity) and backend architecture (Golang).",
+    mainHeading: ["STUDENT", "&", "MAKER"],
+    description: "Turning caffeine into code. Focusing on the intersection of Game Development and Backend Architecture. Currently exploring the possibilities of 3D Web.",
     buttonText: "CONTACT ME",
     target: 'contact',
     action: copyEmail // 绑定点击事件
