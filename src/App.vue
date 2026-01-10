@@ -96,7 +96,8 @@ const projectList = [
     desc: "A visual recognition system backed by robust Go microservices.",
     detail: "Built a high-concurrency visual recognition backend using Go (Gin framework). Integrated OpenCV for image processing and deployed via Docker on a Linux cluster.",
     image: "Hawkyey_demo.png" ,
-    githubLink: "https://github.com/Lucy23333/Hawkeye.git"
+    githubLink: "https://github.com/Lucy23333/Hawkeye.git",
+    demoLink: "https://monitor.anon-tech-blog.xyz/"
   },
   { 
     id: 2, 
